@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronómetro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chronometer-card">
+            <h1 class="title">Cronómetro</h1>
+            
+            <div class="display">
+                <span id="time">00:00:00.000</span>
+            </div>
+            
+            <div class="controls">
+                <button id="startBtn" class="btn btn-start">Iniciar</button>
+                <button id="stopBtn" class="btn btn-stop" disabled>Detener</button>
+                <button id="resetBtn" class="btn btn-reset">Reiniciar</button>
+                <button id="lapBtn" class="btn btn-lap" disabled>Vuelta</button>
+            </div>
+            
+            <div class="laps-section">
+                <h2 class="laps-title">Tiempos Registrados</h2>
+                <div id="lapsList" class="laps-list">
+                    <p class="empty-message">No hay tiempos registrados</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
